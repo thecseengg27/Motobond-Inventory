@@ -1,0 +1,54 @@
+[
+  {
+    "_id": "6b104ff7f3856a131e6c7177",
+    "name": "Siddharth Menon",
+    "company": "Apex Auto Components India Ltd.",
+    "email": "s.menon@apexautocomponents.in",
+    "phone": "+91 98201 44512",
+    "productInterest": "VHB Acrylic",
+    "message": "We require 25mm x 1100um VHB acrylic tape rolls for exterior body side moulding on our SUV platform. Please share bulk pricing for 15,000 metres/quarter.",
+    "status": "new",
+    "__v": 0,
+    "createdAt": "2026-12-02T17:05:59.944Z",
+    "updatedAt": "2026-12-02T17:05:59.944Z"
+  },
+  {
+    "_id": "6b104ff7f3856a131e6c7178",
+    "name": "Rituja Kulkarni",
+    "company": "Kalyani Mobility Systems",
+    "email": "rituja@kalyanimobility.in",
+    "phone": "+91 98450 22918",
+    "productInterest": "Kapton / Polyimide",
+    "message": "Looking for flame-retardant polyimide insulation tape for EV battery busbar assembly. Need datasheet and sample rolls.",
+    "status": "reviewed",
+    "__v": 0,
+    "createdAt": "2026-12-02T17:05:59.944Z",
+    "updatedAt": "2026-12-02T17:05:59.944Z"
+  },
+  {
+    "_id": "6b104ff7f3856a131e6c7179",
+    "name": "Gaurav Malhotra",
+    "company": "Indus Trim & Badging Pvt. Ltd.",
+    "email": "g.malhotra@industrim.in",
+    "phone": "+91 98111 77604",
+    "productInterest": "Die-Cut & Emblem",
+    "message": "Need custom-slit 19mm emblem mounting foam rolls with liner tabbing for our Chakan assembly line.",
+    "status": "contacted",
+    "__v": 0,
+    "createdAt": "2026-12-02T17:05:59.944Z",
+    "updatedAt": "2026-12-02T17:05:59.944Z"
+  },
+  {
+    "_id": "6b104ff7f3856a131e6c717a",
+    "name": "Nandini Krishnan",
+    "company": "Southern Precision Harness",
+    "email": "nandini@spharness.in",
+    "phone": "+91 94440 31882",
+    "productInterest": "Cloth & Harness",
+    "message": "Requesting quote for 19mm abrasion-resistant PET fleece harness tape, 50m rolls, recurring monthly supply to Sriperumbudur.",
+    "status": "new",
+    "__v": 0,
+    "createdAt": "2026-12-02T17:05:59.944Z",
+    "updatedAt": "2026-12-02T17:05:59.944Z"
+  }
+]

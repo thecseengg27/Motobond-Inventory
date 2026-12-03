@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /employee
+Disallow: /employee/
+Disallow: /admin
+Disallow: /admin/
+
+Sitemap: https://motobond-industries.example/sitemap.xml

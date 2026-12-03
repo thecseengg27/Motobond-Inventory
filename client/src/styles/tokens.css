@@ -1,0 +1,62 @@
+/* Motobond Industries Design Tokens (8px baseline grid, WCAG AA palette) */
+:root {
+  /* Brand & Surface Palette */
+  --mb-navy-950: #060b19;
+  --mb-navy-900: #0a122a;
+  --mb-navy-800: #111c3a;
+  --mb-navy-700: #1b2b57;
+
+  --mb-accent-600: #2563eb;
+  --mb-accent-700: #1d4ed8;
+  --mb-accent-500: #3b82f6;
+  --mb-accent-100: #dbeafe;
+  --mb-accent-50: #eff6ff;
+
+  --mb-amber-500: #f59e0b;
+  --mb-amber-600: #d97706;
+  --mb-amber-100: #fef3c7;
+
+  --mb-surface-page: #f8fafc;
+  --mb-surface-card: #ffffff;
+  --mb-surface-muted: #f1f5f9;
+  --mb-border-subtle: #e2e8f0;
+  --mb-border-strong: #cbd5e1;
+
+  --mb-text-primary: #0f172a;
+  --mb-text-secondary: #475569;
+  --mb-text-muted: #64748b;
+
+  /* Status Semantics */
+  --mb-success-600: #059669;
+  --mb-success-50: #ecfdf5;
+  --mb-warning-600: #d97706;
+  --mb-warning-50: #fffbeb;
+  --mb-danger-600: #dc2626;
+  --mb-danger-50: #fef2f2;
+
+  /* Typography */
+  --mb-font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --mb-font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+
+  /* Radii */
+  --mb-radius-sm: 6px;
+  --mb-radius-md: 10px;
+  --mb-radius-lg: 14px;
+  --mb-radius-xl: 20px;
+
+  /* Shadows */
+  --mb-shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --mb-shadow-sm: 0 2px 8px -2px rgba(15, 23, 42, 0.07), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --mb-shadow-md: 0 10px 24px -6px rgba(10, 18, 42, 0.12), 0 4px 10px -2px rgba(10, 18, 42, 0.05);
+  --mb-shadow-lg: 0 22px 44px -12px rgba(10, 18, 42, 0.22);
+
+  /* Spacing Scale (8px grid) */
+  --mb-space-1: 4px;
+  --mb-space-2: 8px;
+  --mb-space-3: 12px;
+  --mb-space-4: 16px;
+  --mb-space-6: 24px;
+  --mb-space-8: 32px;
+  --mb-space-12: 48px;
+  --mb-space-16: 64px;
+}

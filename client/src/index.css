@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "@fontsource/plus-jakarta-sans/800.css";
+@import "./styles/tokens.css";
+
+@layer base {
+  html {
+    font-family: var(--mb-font-sans);
+    scroll-behavior: smooth;
+    color: var(--mb-text-primary);
+    background-color: var(--mb-surface-page);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--mb-font-display);
+    letter-spacing: -0.02em;
+  }
+
+  /* Accessible visible focus rings across all interactive elements */
+  :focus-visible {
+    outline: 2px solid var(--mb-accent-600);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom subtle scrollbars for tables */
+.mb-scrollbar::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.mb-scrollbar::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+.mb-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+.mb-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
